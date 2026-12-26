@@ -1,5 +1,6 @@
-<html>
-	<body>
-		Congratulations! You are old enough to sign up for this site.
-	</body>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<h2 th:text="'Congratulations ' + ${name} + '!'">Congratulations!</h2>
+<p>You are old enough to sign up for this site.</p>
+</body>
 </html>
